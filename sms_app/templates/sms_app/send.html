@@ -1,0 +1,6 @@
+<h1>Send SMS</h1>
+<form method="post" novalidate>
+  {% csrf_token %} {{ form.as_p }}
+  <button type="submit">Send SMS</button>
+</form>
+<p>{{ result }}</p>
