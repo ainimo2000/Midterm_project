@@ -4,3 +4,9 @@
   <button type="submit">Send SMS</button>
 </form>
 <p>{{ result }}</p>
+<h2>History</h2>
+{% for m in history %}
+  <p>{{ m.created }} | {{ m.phone }} | {{ m.message }} | {{ m.status }}</p>
+{% empty %}
+  <p>No messages yet.</p>
+{% endfor %}
