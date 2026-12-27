@@ -43,13 +43,13 @@ The API key is in .env, which is not uploaded. The form has CSRF protection.
 ## Testing Results
 | Test | Expected | Result |
 |---|---|---|
-| Empty inputs | Error shown | |
-| 09 number format | Error shown | |
-| Valid input | Submitted and received | |
-| Phone has no load | textbee shows Failed | |
-| Wrong API key | Error shown | |
-| Missing API key | Error shown | |
-| No internet | Error shown | |
+| Empty inputs | Error shown | Passed |
+| 09 number format | Error shown | Passed |
+| Valid input | Submitted and received | Passed |
+| Phone has no load | textbee shows Failed | Passed |
+| Wrong API key | Error shown | Passed |
+| Missing API key | Error shown | Passed |
+| No internet | Error shown | Passed |
 
 ## Screenshots
 ![Form](screenshots/form.png)
